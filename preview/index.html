@@ -1,0 +1,212 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>MCMS preview: Home</title></head><body>
+<!--
+  MCMS DISTRIBUTION LLC · HOMEPAGE SECTION
+  Paste into a GoDaddy HTML (custom code) section on the Home page.
+  Every tile and chip links to the catalog page at /store.
+-->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap">
+<style>
+:root{--ink:#0a2a4c;--ink-soft:#4b5a6d;--kraft:#e2c77f;--pale:#f2f4f7;--rule:#e2e6eb;--sky:#e8eef6;--gold:#be912a;--gold-ink:#8a6716;
+  --f:"Montserrat",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color-scheme:light}
+body{background:transparent;color:var(--ink);margin:0}
+.mh,.mh *{box-sizing:border-box}
+.mh{font-family:var(--f);font-size:16px;line-height:1.6;color:var(--ink);background:transparent}
+.mh a{color:inherit}
+.mh :focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.mh-wrap{max-width:1120px;margin:0 auto;padding-inline:16px}
+.mh p{margin:0}
+.mh h1,.mh h2,.mh h3{font-weight:800;text-transform:uppercase;letter-spacing:.02em;line-height:1.08;margin:0;text-wrap:balance}
+.mh h1{font-size:clamp(30px,5vw,50px)}
+.mh h2{font-size:clamp(22px,3vw,30px)}
+.mh-eyebrow{font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-ink)}
+.mh-btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:700;font-size:15px;border-radius:4px;padding:14px 24px;background:var(--ink);color:#fff!important;box-shadow:inset 0 -3px 0 var(--gold)}
+.mh-btn:hover{filter:brightness(.92)}
+.mh-btn.ghost{background:transparent;color:var(--ink)!important;box-shadow:inset 0 0 0 2px var(--ink)}
+
+/* Hero */
+.mh-hero{padding-block:60px 48px;text-align:center}
+.mh-hero .mh-wrap{display:flex;flex-direction:column;align-items:center;gap:18px}
+.mh-lead{font-size:clamp(16px,1.6vw,18px);color:var(--ink-soft);max-width:54ch}
+.mh-btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+
+/* Trust strip */
+.mh-trust{background:var(--ink);color:#fff;border-bottom:4px solid var(--gold)}
+.mh-trust ul{list-style:none;margin:0 auto;padding-block:18px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.mh-trust li{display:flex;flex-direction:column;align-items:center;text-align:center;gap:2px}
+.mh-trust b{font-size:15px;font-weight:800;text-transform:uppercase;letter-spacing:.06em}
+.mh-trust span{font-size:13px;color:var(--kraft)}
+
+/* Sections */
+.mh-sec{padding-block:60px}
+.mh-head{display:flex;flex-direction:column;gap:10px;margin-bottom:32px;text-align:center;align-items:center}
+.mh-head p.sub{color:var(--ink-soft);max-width:52ch}
+
+/* Category tiles */
+.mh-cat+.mh-cat{margin-top:36px}
+.mh-cat-h{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:3px solid var(--gold);padding-bottom:10px;margin-bottom:16px}
+.mh-cat-h h3{font-size:18px;letter-spacing:.05em}
+.mh-cat-h span{font-size:13px;color:var(--ink-soft);font-weight:600}
+.mh-new{display:inline-block;background:var(--gold);color:var(--ink);font-size:10px;font-weight:800;letter-spacing:.12em;padding:2px 8px;border-radius:999px;margin-left:10px;vertical-align:3px}
+.mh-tiles{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.mh-tiles a{display:flex;flex-direction:column;height:100%;text-decoration:none;border:1px solid var(--rule);border-radius:10px;overflow:hidden;background:#fff;transition:border-color .15s,box-shadow .15s,transform .15s}
+.mh-tiles a:hover{border-color:var(--ink);box-shadow:0 8px 22px rgba(10,42,76,.12);transform:translateY(-2px)}
+.mh-pic{display:grid;place-items:center;aspect-ratio:4/3;background:#fff;padding:14px;border-bottom:1px solid var(--rule)}
+.mh-pic img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;display:block}
+.mh-pic.ic{background:var(--sky);color:var(--ink)}
+.mh-pic.ic svg{width:38%;height:auto}
+.mh-tt{display:flex;flex-direction:column;gap:2px;padding:12px 14px 14px;line-height:1.35}
+.mh-tt b{font-size:15px;font-weight:700}
+.mh-tt small{font-size:13px;color:var(--ink-soft)}
+.mh-tt em{font-style:normal;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-ink);margin-top:4px}
+
+/* Industries */
+.mh-ind{background:var(--pale)}
+.mh-chips{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.mh-chips a{text-decoration:none;background:#fff;border:1px solid var(--rule);border-radius:999px;padding:11px 18px;font-weight:700;font-size:14px;white-space:nowrap;transition:background .15s,color .15s,border-color .15s}
+.mh-chips a:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+
+/* Brands */
+.mh-brands{display:flex;flex-direction:column;align-items:center;gap:14px;margin-top:44px}
+.mh-brands p{font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-soft)}
+.mh-brand-row{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.mh-brand{display:flex;flex-direction:column;align-items:center;gap:2px;text-decoration:none;border:1px solid var(--rule);border-radius:8px;padding:12px 24px;min-width:160px;background:#fff;transition:border-color .15s}
+.mh-brand:hover{border-color:var(--ink)}
+.mh-brand b{font-size:20px;font-weight:800;letter-spacing:.04em}
+.mh-brand small{font-size:12px;color:var(--ink-soft)}
+
+/* Steps */
+.mh-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;counter-reset:s}
+.mh-steps li{display:flex;flex-direction:column;gap:6px;padding-top:14px;border-top:3px solid var(--gold)}
+.mh-steps li::before{counter-increment:s;content:"0" counter(s);font-weight:800;font-size:13px;color:var(--gold-ink);letter-spacing:.1em}
+.mh-steps b{font-size:15px;text-transform:uppercase;letter-spacing:.04em}
+.mh-steps p{color:var(--ink-soft);font-size:15px}
+
+/* Closing */
+.mh-cta{background:var(--ink);color:#fff;text-align:center;border-top:4px solid var(--gold)}
+.mh-cta .mh-wrap{display:flex;flex-direction:column;align-items:center;gap:14px;padding-block:52px}
+.mh-cta p{color:#c9d4e2;max-width:52ch}
+.mh-cta .mh-btn{background:var(--gold);color:var(--ink)!important;box-shadow:none}
+.mh-cta small{font-size:14px;color:#c9d4e2}
+.mh-cta small a{color:var(--kraft);font-weight:600}
+
+@media (max-width:900px){
+  .mh-tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .mh-steps{grid-template-columns:1fr;gap:16px}
+}
+@media (max-width:560px){
+  .mh-hero{padding-block:40px 34px}
+  .mh-sec{padding-block:44px}
+  .mh-trust ul{grid-template-columns:1fr;gap:10px}
+  .mh-btns{flex-direction:column;width:100%}
+  .mh-btn{width:100%}
+  .mh-tiles{gap:10px}
+  .mh-pic{padding:10px}
+  .mh-tt{padding:10px 11px 12px}
+  .mh-tt b{font-size:14px}
+  .mh-tt small{font-size:12px}
+  .mh-cat-h span{display:none}
+  .mh-chips{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;margin-inline:-16px;padding:2px 16px 6px;scrollbar-width:none}
+  .mh-chips::-webkit-scrollbar{display:none}
+  .mh-brand{min-width:0;flex:1 1 30%;padding:10px 8px}
+  .mh-brand b{font-size:17px}
+}
+@media (prefers-reduced-motion:reduce){.mh *{transition:none!important}.mh-tiles a:hover{transform:none}}
+</style>
+
+<div class="mh">
+  <section class="mh-hero">
+    <div class="mh-wrap">
+      <p class="mh-eyebrow">Veteran owned &amp; operated · Rio Hondo, Texas</p>
+      <h1>Cleaning &amp; safety supplies, quoted fast.</h1>
+      <p class="mh-lead">Gloves, hi-vis, chemicals, mops and more for restaurants, hotels, schools, jobsites and warehouses. Build your list and get pricing within one business day.</p>
+      <a class="mh-btn" href="store.html" >Browse the catalog</a>
+    </div>
+  </section>
+
+  <section class="mh-trust" aria-label="Why MCMS">
+    <ul class="mh-wrap">
+      <li><b>Veteran owned</b><span>And operated, with personal service</span></li>
+      <li><b>215+ products</b><span>Safety, chemicals, mops and more</span></li>
+      <li><b>1 business day</b><span>Typical quote turnaround</span></li>
+    </ul>
+  </section>
+
+  <section class="mh-sec" id="mh-shop">
+    <div class="mh-wrap">
+      <div class="mh-head">
+        <p class="mh-eyebrow">What we carry</p>
+        <h2>Everything to keep your business clean and safe.</h2>
+      </div>
+      <div class="mh-cat">
+        <div class="mh-cat-h"><h3>Safety &amp; PPE<span class="mh-new">NEW</span></h3><span>PIP gloves, eyewear, hard hats and hi-vis</span></div>
+        <ul class="mh-tiles">
+          <li><a href="store.html#gloves" ><span class="mh-pic"><img src="https://flare.fullsource.com/images/items/a/273/PIP-34-874-A1_273x0.jpg" alt="" loading="lazy"></span><span class="mh-tt"><b>Gloves</b><small>Grip, leather, cut and electrical</small></span></a></li>
+          <li><a href="store.html#eyewear-hearing" ><span class="mh-pic"><img src="https://flare.fullsource.com/images/items/a/273/250-32-0020-A_273x0.jpg" alt="" loading="lazy"></span><span class="mh-tt"><b>Eyewear &amp; Hearing</b><small>Safety glasses, readers, ear plugs</small></span></a></li>
+          <li><a href="store.html#hard-hats" ><span class="mh-pic"><img src="https://flare.fullsource.com/images/items/a/273/PIP-280-HP642R-CH-01-A_273x0.jpg" alt="" loading="lazy"></span><span class="mh-tt"><b>Hard Hats</b><small>Hard hats, helmets, bump caps</small></span></a></li>
+          <li><a href="store.html#hi-vis" ><span class="mh-pic"><img src="https://flare.fullsource.com/images/items/a/273/PIP-303-V100LY-A_273x0.jpg" alt="" loading="lazy"></span><span class="mh-tt"><b>Hi-Vis &amp; Rain Gear</b><small>Vests, shirts, rain and cold gear</small></span></a></li>
+        </ul>
+      </div>
+      <div class="mh-cat">
+        <div class="mh-cat-h"><h3>Cleaning Chemicals</h3><span>ProBlend commercial chemicals</span></div>
+        <ul class="mh-tiles">
+          <li><a href="store.html#warewash" ><span class="mh-pic"><img src="https://images.jmcatalog.com/prdimgs/Sea23te3x4/PROB/PROBPB0020740AB.JPG" alt="" loading="lazy"></span><span class="mh-tt"><b>Warewash</b><small>Dish machine, sanitizers, degreasers</small></span></a></li>
+          <li><a href="store.html#hand-care" ><span class="mh-pic"><img src="https://images.jmcatalog.com/prdimgs/Sea23te3x4/PROB/PROBPB0013950AA.JPG" alt="" loading="lazy"></span><span class="mh-tt"><b>Hand Care</b><small>Soaps, sanitizers, dispensers</small></span></a></li>
+          <li><a href="store.html#housekeeping" ><span class="mh-pic"><img src="https://images.jmcatalog.com/prdimgs/Sea23te3x4/PROB/PROBPB0015120AD.JPG" alt="" loading="lazy"></span><span class="mh-tt"><b>Housekeeping</b><small>Restroom, glass, all purpose</small></span></a></li>
+          <li><a href="store.html#laundry" ><span class="mh-pic"><img src="https://images.jmcatalog.com/prdimgs/Sea23te3x4/PROB/PROBPB0016900AA.JPG" alt="" loading="lazy"></span><span class="mh-tt"><b>Laundry</b><small>Detergents, bleach, softeners</small></span></a></li>
+        </ul>
+      </div>
+      <div class="mh-cat">
+        <div class="mh-cat-h"><h3>Tools &amp; Supplies</h3><span>Floor care, liners, paper and emergency</span></div>
+        <ul class="mh-tiles">
+          <li><a href="store.html#mops" ><span class="mh-pic"><img src="https://images.jmcatalog.com/prdimgs/1dem5nEw1/TUW/450/TUWBLL.JPG" alt="" loading="lazy"></span><span class="mh-tt"><b>Mops &amp; Floor Tools</b><small>Wet and dust mops, microfiber</small></span></a></li>
+          <li><a href="store.html#can-liners" ><span class="mh-pic ic"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 22h32l-4 34a4 4 0 0 1-4 4H24a4 4 0 0 1-4-4z"/><path d="M12 22h40"/><path d="M26 22v-6h12v6"/><path d="M27 32v20M37 32v20"/></svg></span><span class="mh-tt"><b>Trash Can Liners</b><small>Quoted to your sizes</small><em>Request a quote</em></span></a></li>
+          <li><a href="store.html#paper-products" ><span class="mh-pic ic"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="26" cy="14" rx="12" ry="5"/><path d="M14 14v38c0 3 5 5 12 5s12-2 12-5V14"/><ellipse cx="26" cy="14" rx="4" ry="1.6"/><path d="M38 22h12v26l-6-4-6 4"/></svg></span><span class="mh-tt"><b>Paper Products</b><small>Towels, tissue, napkins</small><em>Request a quote</em></span></a></li>
+          <li><a href="store.html#aed" ><span class="mh-pic ic"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 54S10 40 10 24a11 11 0 0 1 22-4 11 11 0 0 1 22 4c0 16-22 30-22 30z"/><path d="M20 32h8l4-8 4 14 4-6h6"/></svg></span><span class="mh-tt"><b>AEDs &amp; First Aid</b><small>AEDs, pads, kits, training</small><em>Request a quote</em></span></a></li>
+        </ul>
+      </div>
+      <div class="mh-brands">
+        <p>Brands we carry</p>
+        <div class="mh-brand-row">
+          <a class="mh-brand" href="store.html#pip" ><b>PIP</b><small>Safety &amp; PPE</small></a>
+          <a class="mh-brand" href="store.html#problend" ><b>ProBlend</b><small>Cleaning chemicals</small></a>
+          <a class="mh-brand" href="store.html#tuway" ><b>Tuway</b><small>Mops &amp; floor tools</small></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="mh-sec mh-ind">
+    <div class="mh-wrap">
+      <div class="mh-head">
+        <p class="mh-eyebrow">Shop by industry</p>
+        <h2>Built for the way you work.</h2>
+        <p class="sub">Pick your industry and we'll show you what fits.</p>
+      </div>
+      <nav class="mh-chips" aria-label="Shop by industry"><a href="store.html#restaurants" >Restaurants &amp; Food Service</a><a href="store.html#hotels" >Hotels &amp; Lodging</a><a href="store.html#schools" >Schools, Offices &amp; Churches</a><a href="store.html#manufacturing" >Manufacturing</a><a href="store.html#construction" >Construction</a><a href="store.html#warehousing" >Warehousing</a><a href="store.html#utility" >Electrical &amp; Utility</a></nav>
+    </div>
+  </section>
+
+  <section class="mh-sec">
+    <div class="mh-wrap">
+      <div class="mh-head">
+        <p class="mh-eyebrow">How it works</p>
+        <h2>No checkout. Just a quote.</h2>
+      </div>
+      <ol class="mh-steps">
+        <li><b>Build your list</b><p>Pick products, sizes and quantities from the catalog.</p></li>
+        <li><b>Send it to us</b><p>Add your contact info. No payment is taken online.</p></li>
+        <li><b>Get your pricing</b><p>We reply with your quote, usually within one business day.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="mh-cta">
+    <div class="mh-wrap">
+      <h2>Ready to restock?</h2>
+      <p>MCMS Distribution is veteran owned and based in Rio Hondo, Texas. Every order gets real, personal service.</p>
+      <a class="mh-btn" href="store.html" >Start your quote</a>
+      <small>Questions? <a href="mailto:MCMSDistributionLLC@gmail.com" >MCMSDistributionLLC@gmail.com</a></small>
+    </div>
+  </section>
+</div>
+</body></html>
