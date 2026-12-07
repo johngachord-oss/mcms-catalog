@@ -502,11 +502,10 @@
   ];
   function countIn(bid,c){return PRODUCTS.filter(function(p){return vis(p,bid)&&(c==="All"||inCat(p,c))}).length}
   function renderBrands(){
-    var pub=BRANDS.filter(function(b){return !b.hideName});
-    var bo=[{id:"all",name:"All brands"}].concat(pub.map(function(b){return {id:b.id,name:b.name}}));
-    var hiddenPick=state.brand!=="all"&&BYBRAND[state.brand]&&BYBRAND[state.brand].hideName;
-    $("mq-brand").innerHTML=bo.map(function(b){return '<option value="'+esc(b.id)+'"'+(state.brand===b.id?' selected':'')+'>'+esc(b.name)+'</option>'}).join("")+(hiddenPick?'<option value="'+esc(state.brand)+'" selected>Selected line</option>':'');
-    var noBrand=pub.length<2&&!hiddenPick; $("mq-brand").parentNode.hidden=noBrand; $("mq-brand").parentNode.parentNode.classList.toggle("one",noBrand);
+    /* Shop by brand lives only in this dropdown. Cards for hideName brands still show no maker name. */
+    var bo=[{id:"all",name:"All brands"}].concat(BRANDS.map(function(b){return {id:b.id,name:b.vendor||b.name}}));
+    $("mq-brand").innerHTML=bo.map(function(b){return '<option value="'+esc(b.id)+'"'+(state.brand===b.id?' selected':'')+'>'+esc(b.name)+'</option>'}).join("");
+    var noBrand=BRANDS.length<2; $("mq-brand").parentNode.hidden=noBrand; $("mq-brand").parentNode.parentNode.classList.toggle("one",noBrand);
     $("mq-ind").innerHTML='<option value="all">All industries</option>'+INDUSTRIES.map(function(x){return '<option'+(state.ind===x.name?' selected':'')+'>'+esc(x.name)+'</option>'}).join("");
     $("mq-reset").hidden=(state.brand==="all"&&state.ind==="all");
   }
